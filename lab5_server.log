@@ -1,0 +1,90 @@
+Script started on 2026-12-01 18:24:41+00:00 [TERM="xterm-256color" TTY="/dev/pts/3" COLUMNS="76" LINES="41"]
+[?2004h]0;oksana@DESKTOP-523JC61: ~/lab5[01;32moksana@DESKTOP-523JC61[00m:[01;34m~/lab5[00m$ [7mexport TZ=Europe/Kyiv[27mexport TZ=Europe/Kyiv
+[?2004l[?2004h]0;oksana@DESKTOP-523JC61: ~/lab5[01;32moksana@DESKTOP-523JC61[00m:[01;34m~/lab5[00m$ [7mexport PS1='\[\e[01;32m\]\u@\h\[\e[0m\] \[\e[[27m[7m3[27m[7m3m\][\D{%Y-%m-%d %H:%M:%S}]\[\e[0m\] \[\e[01;34m\]\w\[\e[0m\]\$ '[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cexport PS1='\[\e[01;32m\]\u@\h\[\e[0m\] \[\e[33m\][\D{%Y-%m-%d %H:%M:%S}]\[\e[0m\] \[\e[01;34m\]\w\[\e[0m\]\$ '
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:24:49][0m [01;34m~/lab5[0m$ [7mwhoami; hostname; date[27mwhoami; hostname; date
+[?2004loksana
+DESKTOP-523JC61
+Tue Dec  1 20:24:54 EET 2026
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:24:54][0m [01;34m~/lab5[0m$ [7miperf -s[27miperf -s
+[?2004l------------------------------------------------------------
+Server listening on TCP port 5001
+TCP window size:  128 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.1 port 5001 connected with 10.0.0.2 port 33734
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-10.0052 sec  15.8 GBytes  13.5 Gbits/sec
+sudo ip netns exec pc2 iperf -c 10.0.0.1
+
+
+
+
+^C[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:39:12][0m [01;34m~/lab5[0m$ [7miperf -s[27miperf -s
+[?2004l------------------------------------------------------------
+Server listening on TCP port 5001
+TCP window size:  128 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.1 port 5001 connected with 10.0.0.2 port 48338
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-10.0050 sec  21.6 GBytes  18.6 Gbits/sec
+[  2] local 10.0.0.1 port 5001 connected with 10.0.0.2 port 43314
+[ ID] Interval       Transfer     Bandwidth
+[  2] 0.0000-10.0028 sec  21.8 GBytes  18.8 Gbits/sec
+^C[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:51:31][0m [01;34m~/lab5[0m$ [7miperf -s -u[27miperf -s -u
+[?2004l------------------------------------------------------------
+Server listening on UDP port 5001
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.1 port 5001 connected with 10.0.0.2 port 53997
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  1] 0.0000-10.0157 sec  1.25 MBytes  1.05 Mbits/sec   0.012 ms 0/894 (0%)
+[  2] local 10.0.0.1 port 5001 connected with 10.0.0.2 port 59981
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  2] 0.0000-10.0156 sec  1.25 MBytes  1.05 Mbits/sec   0.011 ms 0/894 (0%)
+[  3] local 10.0.0.1 port 5001 connected with 10.0.0.2 port 55077
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  3] 0.0000-3.0063 sec   385 KBytes  1.05 Mbits/sec   0.008 ms 0/789 (0%)
+^C
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:57:23][0m [01;34m~/lab5[0m$ 
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:57:23][0m [01;34m~/lab5[0m$ [7miperf -s[27miperf -s
+[?2004l------------------------------------------------------------
+Server listening on TCP port 5001
+TCP window size:  128 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.1 port 5001 connected with 10.0.0.2 port 34794
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-120.0002 sec   480 GBytes  34.4 Gbits/sec
+^C[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:02:20][0m [01;34m~/lab5[0m$ [7miperf -s -u -l 65000[27miperf -s -u -l 65000
+[?2004l------------------------------------------------------------
+Server listening on UDP port 5001
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.1 port 5001 connected with 10.0.0.2 port 45412
+[  2] local 10.0.0.1 port 5001 connected with 10.0.0.2 port 38989
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  2] 0.0000-33.3340 sec  25.1 GBytes  6.46 Gbits/sec   0.003 ms 440/414468 (0.11%)
+[  1] 0.0000-41.4042 sec  31.4 GBytes  6.51 Gbits/sec   0.003 ms 94/518288 (0.018%)
+[ ID] Interval       Transfer     Bandwidth
+[SUM] 0.0000-41.4042 sec  56.4 GBytes  11.7 Gbits/sec   534/932756 (0.057%)
+[  3] WARNING: ack of last datagram failed.
+[  3] local 10.0.0.1 port 5001 connected with 10.0.0.2 port 37004
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  3] 0.0000-60.0001 sec  46.6 GBytes  6.67 Gbits/sec   0.003 ms 595/770729 (0.077%)
+^C[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:06:27][0m [01;34m~/lab5[0m$ [7miperf -s -u[27miperf -s -u
+[?2004l------------------------------------------------------------
+Server listening on UDP port 5001
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.1 port 5001 connected with 10.0.0.2 port 49337
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  1] 0.0000-60.0000 sec  8.91 GBytes  1.27 Gbits/sec   0.000 ms 2235/9564031 (0.023%)
+^C[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:09:16][0m [01;34m~/lab5[0m$ [7miperf -s[27miperf -s
+[?2004l------------------------------------------------------------
+Server listening on TCP port 5001
+TCP window size:  128 KByte (default)
+------------------------------------------------------------
+^C[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:09:47][0m [01;34m~/lab5[0m$ [7mdate[27mdate
+[?2004lTue Dec  1 21:09:57 EET 2026
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:09:57][0m [01;34m~/lab5[0m$ [7mexit[27mexit
+[?2004lexit
+
+Script done on 2026-12-01 19:10:07+00:00 [COMMAND_EXIT_CODE="0"]

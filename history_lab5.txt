@@ -1,0 +1,63 @@
+  320  export TZ=Europe/Kyiv
+  321  export PS1='\[\e[01;32m\]\u@\h\[\e[0m\] \[\e[33m\][\D{%Y-%m-%d %H:%M:%S}]\[\e[0m\] \[\e[01;34m\]\w\[\e[0m\]\$ '
+  322  whoami; hostname; date
+  323  sudo apt update
+  324  sudo apt install -y iperf gnuplot
+  325  iperf --version
+  326  sudo ip netns add pc2
+  327  sudo ip link add veth-pc1 type veth peer name pc2-eth0
+  328  sudo ip link set pc2-eth0 netns pc2
+  329  sudo ip -n pc2 link set pc2-eth0 name eth0
+  330  sudo ip addr add 10.0.0.1/24 dev veth-pc1
+  331  sudo ip link set veth-pc1 up
+  332  sudo ip -n pc2 addr add 10.0.0.2/24 dev eth0
+  333  sudo ip -n pc2 link set eth0 up
+  334  sudo ip -n pc2 link set lo up
+  335  sudo ip netns exec pc2 ping -c 3 10.0.0.1
+  336  sudo wireshark &
+  337  sudo ip netns exec pc2 iperf -c 10.0.0.1 -u -i 1 -t 5
+  338  sudo ip netns exec pc2 iperf -c 10.0.0.1 -t 5
+  339  sudo ip netns exec pc2 iperf -c 10.0.0.1
+  340  sudo rm -f /tmp/wireshark_*
+  341  df -h /tmp
+  342  sudo pkill dumpcap
+  343  df -h /tmp
+  344  sudo du -sh /tmp/* 2>/dev/null | sort -h | tail -5
+  345  sudo pkill -9 wireshark
+  346  sudo pkill -9 dumpcap
+  347  df -h /tmp
+  348  sudo wireshark &
+  349  sudo ip netns exec pc2 iperf -c 10.0.0.1
+  350  sudo ip netns exec pc2 iperf -c 10.0.0.1 -i 1
+  351  sudo ip netns exec pc2 iperf -c 10.0.0.1 -u
+  352  sudo ip netns exec pc2 iperf -c 10.0.0.1 -u -i 1
+  353  sudo ip netns exec pc2 iperf -c 10.0.0.1 -u -t 3 -l 500
+  354  sudo pkill dumpcap
+  355  nano bashTCP
+  356  chmod +x ./bashTCP
+  357  cat bashTCP
+  358  sudo ip netns exec pc2 ./bashTCP 10.0.0.1 pc2
+  359  nano plotTCP.gpi
+  360  chmod +x plotTCP.gpi
+  361  ./plotTCP.gpi
+  362  sudo -v
+  363  sudo ip netns exec pc2 iperf -c 10.0.0.1 -i 1 -t 60 -b 70G -l 65000 -u > udp_big.txt &
+  364  sudo pkill -f "iperf -c"
+  365  pgrep -a iperf
+  366  sudo ip netns exec pc2 iperf -c 10.0.0.1 -i 1 -t 60 -b 70G -l 65000 -u > udp_big.txt &
+  367  ping -c 5 google.com
+  368  free -h
+  369  vmstat 1 30 | tee vmstat_udp_big.txt
+  370  sleep 20
+  371  cat udp_big.txt
+  372  sudo -v
+  373  sudo ip netns exec pc2 iperf -c 10.0.0.1 -i 1 -t 60 -b 3G -l 1000 -u > udp_small.txt &
+  374  ping -c 5 google.com
+  375  top -b -n 1 | head -15
+  376  vmstat 1 30 | tee vmstat_udp_small.txt
+  377  sleep 20
+  378  cat udp_small.txt
+  379  sudo ip netns exec pc2 iperf -c 10.0.0.1 -u -t 3
+  380  sudo ip netns del pc2
+  381  sudo chown -R oksana:oksana ~/lab5
+  382  history > ~/lab5/history_lab5.txt

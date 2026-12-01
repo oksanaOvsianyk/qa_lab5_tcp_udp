@@ -1,0 +1,747 @@
+Script started on 2026-12-01 18:21:47+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="76" LINES="41"]
+[?2004h]0;oksana@DESKTOP-523JC61: ~/lab5[01;32moksana@DESKTOP-523JC61[00m:[01;34m~/lab5[00m$ [7mexport TZ=Europe/Kyiv[27mexport TZ=Europe/Kyiv
+[?2004l[?2004h]0;oksana@DESKTOP-523JC61: ~/lab5[01;32moksana@DESKTOP-523JC61[00m:[01;34m~/lab5[00m$ [7mexport PS1='\[\e[01;32m\]\u@\h\[\e[0m\] \[\e[[27m[7m3[27m[7m3m\][\D{%Y-%m-%d %H:%M:%S}]\[\e[0m\] \[\e[01;34m\]\w\[\e[0m\]\$ '[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cexport PS1='\[\e[01;32m\]\u@\h\[\e[0m\] \[\e[33m\][\D{%Y-%m-%d %H:%M:%S}]\[\e[0m\] \[\e[01;34m\]\w\[\e[0m\]\$ '
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:21:56][0m [01;34m~/lab5[0m$ [7mwhoami; hostname; date[27mwhoami; hostname; date
+[?2004loksana
+DESKTOP-523JC61
+Tue Dec  1 20:22:01 EET 2026
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:22:01][0m [01;34m~/lab5[0m$ [7msudo apt update[27msudo apt update
+[?2004l[sudo: authenticate] Password: ********        
+[33m0% [Working][0m            Get:1 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+[33m0% [Waiting for headers] [1 InRelease 9478 B/137 kB 7%] [Waiting for header[0m                                                                           Hit:2 http://archive.ubuntu.com/ubuntu resolute InRelease
+[33m                                                                           0% [1 InRelease 47.1 kB/137 kB 34%] [Waiting for headers][0m[33m0% [Waiting for headers] [1 InRelease 89.1 kB/137 kB 65%] [Waiting for head[0m                                                                           Hit:3 http://archive.ubuntu.com/ubuntu resolute-updates InRelease
+[33m                                                                           0% [1 InRelease 108 kB/137 kB 79%] [Waiting for headers][0m[33m0% [Waiting for headers] [1 InRelease 127 kB/137 kB 92%] [Waiting for heade[0m[33m                                                                           0% [Waiting for headers] [Waiting for headers][0m                                              Hit:4 https://ppa.launchpadcontent.net/wireshark-dev/stable/ubuntu resolute InRelease
+[33m                                              0% [Waiting for headers][0m[33m0% [Waiting for headers][0m[33m0% [Waiting for headers] [Waiting for headers][0m                                              Hit:5 http://archive.ubuntu.com/ubuntu resolute-backports InRelease
+[33m                                              0% [Waiting for headers][0m[33m29% [Waiting for headers][0m                         Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [767 kB]
+[33m29% [6 Packages 790 B/767 kB 0%][0m[33m                                83% [Working][0m[33m83% [6 Packages store 0 B] [Waiting for headers][0m                                                Get:7 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [230 kB]
+[33m84% [6 Packages store 0 B] [7 Packages 790 B/230 kB 0%][0m[33m                                                       100% [6 Packages store 0 B][0m[33m                           100% [Working][0m[33m100% [7 Packages store 0 B][0m[33m                           100% [Working][0m              Fetched 1135 kB in 1s (1589 kB/s)
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 4%Reading package lists... 4%Reading package lists... 6%Reading package lists... 6%Reading package lists... 43%Reading package lists... 56%Reading package lists... 56%Reading package lists... 77%Reading package lists... 77%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 79%Reading package lists... 79%Reading package lists... 79%Reading package lists... 79%Reading package lists... 82%Reading package lists... 82%Reading package lists... 84%Reading package lists... 84%Reading package lists... 85%Reading package lists... 85%Reading package lists... 86%Reading package lists... 86%Reading package lists... 88%Reading package lists... 88%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 93%Reading package lists... 93%Reading package lists... 94%Reading package lists... 94%Reading package lists... 95%Reading package lists... 95%Reading package lists... 95%Reading package lists... 95%Reading package lists... 95%Reading package lists... 97%Reading package lists... 97%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%                             Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%                                Reading state information... 0%Reading state information... 0%                                [1m161 packages can be upgraded. Run 'apt list --upgradable' to see them.
+[0m[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:22:19][0m [01;34m~/lab5[0m$ [7msudo apt install -y ipe[27m[7mr[27m[7mf gnuplot[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:22:19][0m [01;34m~/lab5[0m$ sudo apt install -y iperf gnuplot
+[?2004lReading package lists... 0%Reading package lists... 100%                              Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%                                Reading state information... 0%Reading state information... 0%                                Solving dependencies... 0%Solving dependencies... 10%                            Installing:
+[32m  gnuplot  iperf
+[0m
+Installing dependencies:
+[32m  aglfn         libdecor-0-plugin-1-gtk  libsdl2-2.0-0
+  gnuplot-data  libgd3                   libsdl2-classic
+  gnuplot-qt    libpcre2-32-0            libwxbase3.2-1t64
+  libdecor-0-0  libqt5printsupport5t64   libwxgtk3.2-1t64
+[0m
+Suggested packages:
+  gnuplot-doc  libgd-tools
+
+Summary:
+  Upgrading: 0, Installing: 14, Removing: 0, Not Upgrading: 161
+  Download size: 8495 kB
+  Space needed: 29.3 MB / 1023 GB available
+
+[33m0% [Working][0m            Get:1 http://archive.ubuntu.com/ubuntu resolute/universe amd64 aglfn all 1.7+git20191031.4036a9c-2build1 [33.2 kB]
+[33m0% [1 aglfn 5792 B/33.2 kB 17%][0m[33m                               2% [Working][0m            Get:2 http://archive.ubuntu.com/ubuntu resolute/universe amd64 gnuplot-data all 6.0.2+dfsg1-2ubuntu2 [76.1 kB]
+[33m2% [2 gnuplot-data 0 B/76.1 kB 0%][0m[33m                                  4% [Waiting for headers][0m                        Get:3 http://archive.ubuntu.com/ubuntu resolute/main amd64 libgd3 amd64 2.3.3-13ubuntu2 [130 kB]
+[33m4% [3 libgd3 9552 B/130 kB 7%][0m[33m                              7% [Waiting for headers][0m                        Get:4 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libqt5printsupport5t64 amd64 5.15.18+dfsg-1ubuntu1 [209 kB]
+[33m7% [4 libqt5printsupport5t64 12.3 kB/209 kB 6%][0m[33m                                               10% [Waiting for headers][0m                         Get:5 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libpcre2-32-0 amd64 10.46-1ubuntu0.1 [228 kB]
+[33m10% [5 libpcre2-32-0 8192 B/228 kB 4%][0m[33m                                      14% [Waiting for headers][0m                         Get:6 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libwxbase3.2-1t64 amd64 3.2.9+dfsg-1 [931 kB]
+[33m14% [6 libwxbase3.2-1t64 16.4 kB/931 kB 2%][0m[33m                                           24% [Waiting for headers][0m                         Get:7 http://archive.ubuntu.com/ubuntu resolute/main amd64 libdecor-0-0 amd64 0.2.5-1 [16.5 kB]
+[33m24% [7 libdecor-0-0 7979 B/16.5 kB 48%][0m[33m                                       25% [Waiting for headers][0m                         Get:8 http://archive.ubuntu.com/ubuntu resolute/main amd64 libsdl2-classic amd64 2.32.10+dfsg-6 [710 kB]
+[33m25% [8 libsdl2-classic 6527 B/710 kB 1%][0m[33m                                        33% [Waiting for headers][0m                         Get:9 http://archive.ubuntu.com/ubuntu resolute/main amd64 libsdl2-2.0-0 amd64 2.32.10+dfsg-6 [14.0 kB]
+[33m34% [9 libsdl2-2.0-0 14.0 kB/14.0 kB 100%][0m[33m                                          35% [Working][0m             Get:10 http://archive.ubuntu.com/ubuntu resolute/universe amd64 libwxgtk3.2-1t64 amd64 3.2.9+dfsg-1 [4703 kB]
+[33m35% [10 libwxgtk3.2-1t64 0 B/4703 kB 0%][0m[33m65% [10 libwxgtk3.2-1t64 3188 kB/4703 kB 68%][0m[33m                                             81% [Waiting for headers][0m                         Get:11 http://archive.ubuntu.com/ubuntu resolute/universe amd64 gnuplot-qt amd64 6.0.2+dfsg1-2ubuntu2 [1258 kB]
+[33m81% [11 gnuplot-qt 5792 B/1258 kB 0%][0m[33m                                     94% [Waiting for headers][0m                         Get:12 http://archive.ubuntu.com/ubuntu resolute/universe amd64 gnuplot all 6.0.2+dfsg1-2ubuntu2 [3570 B]
+[33m94% [12 gnuplot 3570 B/3570 B 100%][0m[33m                                   95% [Working][0m             Get:13 http://archive.ubuntu.com/ubuntu resolute/universe amd64 iperf amd64 2.2.1+dfsg-1build1 [161 kB]
+[33m95% [13 iperf 0 B/161 kB 0%][0m[33m                            98% [Waiting for headers][0m                         Get:14 http://archive.ubuntu.com/ubuntu resolute/main amd64 libdecor-0-plugin-1-gtk amd64 0.2.5-1 [22.6 kB]
+[33m98% [14 libdecor-0-plugin-1-gtk 2186 B/22.6 kB 10%][0m[33m                                                   100% [Working][0m              Fetched 8495 kB in 2s (4554 kB/s)
+
+7[0;40r8[1ASelecting previously unselected package aglfn.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 65032 files and directories currently installed.)
+Preparing to unpack .../00-aglfn_1.7+git20191031.4036a9c-2build1_all.deb ...
+7[41;0f[42m[30mProgress: [  0%][49m[39m [                                                      ] 87[41;0f[42m[30mProgress: [  2%][49m[39m [▉                                                     ] 8Unpacking aglfn (1.7+git20191031.4036a9c-2build1) ...
+7[41;0f[42m[30mProgress: [  4%][49m[39m [█▉                                                    ] 8Selecting previously unselected package gnuplot-data.
+Preparing to unpack .../01-gnuplot-data_6.0.2+dfsg1-2ubuntu2_all.deb ...
+7[41;0f[42m[30mProgress: [  5%][49m[39m [██▊                                                   ] 8Unpacking gnuplot-data (6.0.2+dfsg1-2ubuntu2) ...
+7[41;0f[42m[30mProgress: [  7%][49m[39m [███▊                                                  ] 8Selecting previously unselected package libgd3:amd64.
+Preparing to unpack .../02-libgd3_2.3.3-13ubuntu2_amd64.deb ...
+7[41;0f[42m[30mProgress: [  9%][49m[39m [████▋                                                 ] 8Unpacking libgd3:amd64 (2.3.3-13ubuntu2) ...
+7[41;0f[42m[30mProgress: [ 11%][49m[39m [█████▋                                                ] 8Selecting previously unselected package libqt5printsupport5t64:amd64.
+Preparing to unpack .../03-libqt5printsupport5t64_5.15.18+dfsg-1ubuntu1_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 12%][49m[39m [██████▋                                               ] 8Unpacking libqt5printsupport5t64:amd64 (5.15.18+dfsg-1ubuntu1) ...
+7[41;0f[42m[30mProgress: [ 14%][49m[39m [███████▌                                              ] 8Selecting previously unselected package libpcre2-32-0:amd64.
+Preparing to unpack .../04-libpcre2-32-0_10.46-1ubuntu0.1_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 16%][49m[39m [████████▌                                             ] 8Unpacking libpcre2-32-0:amd64 (10.46-1ubuntu0.1) ...
+7[41;0f[42m[30mProgress: [ 18%][49m[39m [█████████▍                                            ] 8Selecting previously unselected package libwxbase3.2-1t64:amd64.
+Preparing to unpack .../05-libwxbase3.2-1t64_3.2.9+dfsg-1_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 19%][49m[39m [██████████▍                                           ] 8Unpacking libwxbase3.2-1t64:amd64 (3.2.9+dfsg-1) ...
+7[41;0f[42m[30mProgress: [ 21%][49m[39m [███████████▎                                          ] 8Selecting previously unselected package libdecor-0-0:amd64.
+Preparing to unpack .../06-libdecor-0-0_0.2.5-1_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 23%][49m[39m [████████████▎                                         ] 8Unpacking libdecor-0-0:amd64 (0.2.5-1) ...
+7[41;0f[42m[30mProgress: [ 25%][49m[39m [█████████████▎                                        ] 8Selecting previously unselected package libsdl2-classic:amd64.
+Preparing to unpack .../07-libsdl2-classic_2.32.10+dfsg-6_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 26%][49m[39m [██████████████▏                                       ] 8Unpacking libsdl2-classic:amd64 (2.32.10+dfsg-6) ...
+7[41;0f[42m[30mProgress: [ 28%][49m[39m [███████████████▏                                      ] 8Selecting previously unselected package libsdl2-2.0-0:amd64.
+Preparing to unpack .../08-libsdl2-2.0-0_2.32.10+dfsg-6_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 30%][49m[39m [████████████████                                      ] 8Unpacking libsdl2-2.0-0:amd64 (2.32.10+dfsg-6) ...
+7[41;0f[42m[30mProgress: [ 32%][49m[39m [█████████████████                                     ] 8Selecting previously unselected package libwxgtk3.2-1t64:amd64.
+Preparing to unpack .../09-libwxgtk3.2-1t64_3.2.9+dfsg-1_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 33%][49m[39m [█████████████████▉                                    ] 8Unpacking libwxgtk3.2-1t64:amd64 (3.2.9+dfsg-1) ...
+7[41;0f[42m[30mProgress: [ 35%][49m[39m [██████████████████▉                                   ] 8Selecting previously unselected package gnuplot-qt.
+Preparing to unpack .../10-gnuplot-qt_6.0.2+dfsg1-2ubuntu2_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 37%][49m[39m [███████████████████▉                                  ] 8Unpacking gnuplot-qt (6.0.2+dfsg1-2ubuntu2) ...
+7[41;0f[42m[30mProgress: [ 39%][49m[39m [████████████████████▊                                 ] 8Selecting previously unselected package gnuplot.
+Preparing to unpack .../11-gnuplot_6.0.2+dfsg1-2ubuntu2_all.deb ...
+7[41;0f[42m[30mProgress: [ 40%][49m[39m [█████████████████████▊                                ] 8Unpacking gnuplot (6.0.2+dfsg1-2ubuntu2) ...
+7[41;0f[42m[30mProgress: [ 42%][49m[39m [██████████████████████▋                               ] 8Selecting previously unselected package iperf.
+Preparing to unpack .../12-iperf_2.2.1+dfsg-1build1_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 44%][49m[39m [███████████████████████▋                              ] 8Unpacking iperf (2.2.1+dfsg-1build1) ...
+7[41;0f[42m[30mProgress: [ 46%][49m[39m [████████████████████████▋                             ] 8Selecting previously unselected package libdecor-0-plugin-1-gtk:amd64.
+Preparing to unpack .../13-libdecor-0-plugin-1-gtk_0.2.5-1_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 47%][49m[39m [█████████████████████████▌                            ] 8Unpacking libdecor-0-plugin-1-gtk:amd64 (0.2.5-1) ...
+7[41;0f[42m[30mProgress: [ 49%][49m[39m [██████████████████████████▌                           ] 8Setting up libpcre2-32-0:amd64 (10.46-1ubuntu0.1) ...
+7[41;0f[42m[30mProgress: [ 51%][49m[39m [███████████████████████████▍                          ] 87[41;0f[42m[30mProgress: [ 53%][49m[39m [████████████████████████████▍                         ] 8Setting up iperf (2.2.1+dfsg-1build1) ...
+7[41;0f[42m[30mProgress: [ 54%][49m[39m [█████████████████████████████▎                        ] 87[41;0f[42m[30mProgress: [ 56%][49m[39m [██████████████████████████████▎                       ] 8Setting up aglfn (1.7+git20191031.4036a9c-2build1) ...
+7[41;0f[42m[30mProgress: [ 58%][49m[39m [███████████████████████████████▎                      ] 87[41;0f[42m[30mProgress: [ 60%][49m[39m [████████████████████████████████▏                     ] 8Setting up libgd3:amd64 (2.3.3-13ubuntu2) ...
+7[41;0f[42m[30mProgress: [ 61%][49m[39m [█████████████████████████████████▏                    ] 87[41;0f[42m[30mProgress: [ 63%][49m[39m [██████████████████████████████████                    ] 8Setting up libdecor-0-0:amd64 (0.2.5-1) ...
+7[41;0f[42m[30mProgress: [ 65%][49m[39m [███████████████████████████████████                   ] 87[41;0f[42m[30mProgress: [ 67%][49m[39m [███████████████████████████████████▉                  ] 8Setting up libwxbase3.2-1t64:amd64 (3.2.9+dfsg-1) ...
+7[41;0f[42m[30mProgress: [ 68%][49m[39m [████████████████████████████████████▉                 ] 87[41;0f[42m[30mProgress: [ 70%][49m[39m [█████████████████████████████████████▉                ] 8Setting up libdecor-0-plugin-1-gtk:amd64 (0.2.5-1) ...
+7[41;0f[42m[30mProgress: [ 72%][49m[39m [██████████████████████████████████████▊               ] 87[41;0f[42m[30mProgress: [ 74%][49m[39m [███████████████████████████████████████▊              ] 8Setting up libqt5printsupport5t64:amd64 (5.15.18+dfsg-1ubuntu1) ...
+7[41;0f[42m[30mProgress: [ 75%][49m[39m [████████████████████████████████████████▋             ] 87[41;0f[42m[30mProgress: [ 77%][49m[39m [█████████████████████████████████████████▋            ] 8Setting up gnuplot-data (6.0.2+dfsg1-2ubuntu2) ...
+7[41;0f[42m[30mProgress: [ 79%][49m[39m [██████████████████████████████████████████▋           ] 87[41;0f[42m[30mProgress: [ 81%][49m[39m [███████████████████████████████████████████▌          ] 8Setting up libsdl2-classic:amd64 (2.32.10+dfsg-6) ...
+7[41;0f[42m[30mProgress: [ 82%][49m[39m [████████████████████████████████████████████▌         ] 87[41;0f[42m[30mProgress: [ 84%][49m[39m [█████████████████████████████████████████████▍        ] 8Setting up libsdl2-2.0-0:amd64 (2.32.10+dfsg-6) ...
+7[41;0f[42m[30mProgress: [ 86%][49m[39m [██████████████████████████████████████████████▍       ] 87[41;0f[42m[30mProgress: [ 88%][49m[39m [███████████████████████████████████████████████▎      ] 8Setting up libwxgtk3.2-1t64:amd64 (3.2.9+dfsg-1) ...
+7[41;0f[42m[30mProgress: [ 89%][49m[39m [████████████████████████████████████████████████▎     ] 87[41;0f[42m[30mProgress: [ 91%][49m[39m [█████████████████████████████████████████████████▎    ] 8Setting up gnuplot-qt (6.0.2+dfsg1-2ubuntu2) ...
+7[41;0f[42m[30mProgress: [ 93%][49m[39m [██████████████████████████████████████████████████▏   ] 8update-alternatives: using /usr/bin/gnuplot-qt to provide /usr/bin/gnuplot (gnuplot) in auto mode
+7[41;0f[42m[30mProgress: [ 95%][49m[39m [███████████████████████████████████████████████████▏  ] 8Setting up gnuplot (6.0.2+dfsg1-2ubuntu2) ...
+7[41;0f[42m[30mProgress: [ 96%][49m[39m [████████████████████████████████████████████████████  ] 87[41;0f[42m[30mProgress: [ 98%][49m[39m [█████████████████████████████████████████████████████ ] 8Processing triggers for man-db (2.13.1-1build1) ...
+Processing triggers for libc-bin (2.43-2ubuntu2.3) ...
+
+7[0;41r8[1A[J[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:22:30][0m [01;34m~/lab5[0m$ [7miperf --version[27miperf --version
+[?2004liperf version 2.2.1 (4 Nov 2024) pthreads
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:22:46][0m [01;34m~/lab5[0m$ [7msudo ip netns add pc2[27msudo ip netns add pc2
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:00][0m [01;34m~/lab5[0m$ [7msudo ip link add veth-p[27m[7mc[27m[7m1 type veth peer name pc2-eth0[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:00][0m [01;34m~/lab5[0m$ sudo ip link add veth-pc1 type veth peer name pc2-eth0
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:04][0m [01;34m~/lab5[0m$ [7msudo ip link set pc2-et[27m[7mh[27m[7m0 netns pc2[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:04][0m [01;34m~/lab5[0m$ sudo ip link set pc2-eth0 netns pc2
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:09][0m [01;34m~/lab5[0m$ [7msudo ip -n pc2 link set[27m[7m [27m[7mpc2-eth0 name eth0[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:09][0m [01;34m~/lab5[0m$ sudo ip -n pc2 link set pc2-eth0 name eth0
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:22][0m [01;34m~/lab5[0m$ [7msudo ip addr add 10.0.0[27m[7m.[27m[7m1/24 dev veth-pc1[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:22][0m [01;34m~/lab5[0m$ sudo ip addr add 10.0.0.1/24 dev veth-pc1
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:32][0m [01;34m~/lab5[0m$ [7msudo ip link set veth-p[27m[7mc[27m[7m1 up[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:32][0m [01;34m~/lab5[0m$ sudo ip link set veth-pc1 up
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:37][0m [01;34m~/lab5[0m$ [7msudo ip -n pc2 addr add[27m[7m [27m[7m10.0.0.2/24 dev eth0[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:37][0m [01;34m~/lab5[0m$ sudo ip -n pc2 addr add 10.0.0.2/24 dev eth0
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:58][0m [01;34m~/lab5[0m$ [7msudo ip -n pc2 link set[27m[7m [27m[7meth0 up[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:23:58][0m [01;34m~/lab5[0m$ sudo ip -n pc2 link set eth0 up
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:24:02][0m [01;34m~/lab5[0m$ [7msudo ip -n pc2 link set[27m[7m [27m[7mlo up[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:24:02][0m [01;34m~/lab5[0m$ sudo ip -n pc2 link set lo up
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:24:07][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mp[27m[7ming -c 3 10.0.0.1[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:24:07][0m [01;34m~/lab5[0m$ sudo ip netns exec pc2 ping -c 3 10.0.0.1
+[?2004lPING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.310 ms
+64 bytes from 10.0.0.1: icmp_seq=2 ttl=64 time=0.046 ms
+64 bytes from 10.0.0.1: icmp_seq=3 ttl=64 time=0.055 ms
+
+--- 10.0.0.1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2050ms
+rtt min/avg/max/mdev = 0.046/0.137/0.310/0.122 ms
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:24:15][0m [01;34m~/lab5[0m$ [7msudo wireshark &[27msudo wireshark &
+[?2004l[1] 14311
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:25:19][0m [01;34m~/lab5[0m$  ** (wireshark:14314) 20:25:28.349310 [Capture [36mMESSAGE[0m] -- Capture Start ...
+ ** (wireshark:14314) 20:25:28.385177 [Capture [36mMESSAGE[0m] -- Capture started
+ ** (wireshark:14314) 20:25:28.385329 [Capture [36mMESSAGE[0m] -- File: "/tmp/wireshark_veth-pc1EE0HZ3.pcapng"
+
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:25:36][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mperf -c 10.0.0.1 -u -i 1 -t 5[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:25:36][0m [01;34m~/lab5[0m$ sudo ip netns exec pc2 iperf -c 10.0.0.1 -u -i 1 -t 5
+[?2004l------------------------------------------------------------
+Client connecting to 10.0.0.1, UDP port 5001
+Sending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.2 port 42954 connected with 10.0.0.1 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-1.0000 sec   129 KBytes  1.06 Mbits/sec
+[  1] 1.0000-2.0000 sec   128 KBytes  1.05 Mbits/sec
+[  1] 2.0000-3.0000 sec   128 KBytes  1.05 Mbits/sec
+[  1] 3.0000-4.0000 sec   128 KBytes  1.05 Mbits/sec
+[  1] 4.0000-5.0000 sec   128 KBytes  1.05 Mbits/sec
+[  1] 0.0000-5.0135 sec   642 KBytes  1.05 Mbits/sec
+[  1] Sent 448 datagrams
+[  1] Read UDP fin failed: Connection refused
+[  1] Read UDP fin failed: Connection refused
+[  3] WARNING: did not receive ack of last datagram after 10 tries.
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:25:46][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mperf -c 10.0.0.1 -t 5[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:25:46][0m [01;34m~/lab5[0m$ sudo ip netns exec pc2 iperf -c 10.0.0.1 -t 5
+[?2004l------------------------------------------------------------
+Client connecting to 10.0.0.1, TCP port 5001
+TCP window size: 16.0 KByte (default)
+------------------------------------------------------------
+[  1] tcp connect to 10.0.0.1 port 5001 failed (Connection refused) on 2026-12-01 20:25:59 (EET)
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:25:59][0m [01;34m~/lab5[0m$  ** (wireshark:14314) 20:26:26.339906 [Capture [36mMESSAGE[0m] -- Capture Stop ...
+ ** (wireshark:14314) 20:26:26.379585 [Capture [36mMESSAGE[0m] -- Capture stopped.
+ ** (wireshark:14314) 20:27:56.731357 [Capture [36mMESSAGE[0m] -- Capture Start ...
+ ** (wireshark:14314) 20:27:56.787572 [Capture [36mMESSAGE[0m] -- Capture started
+ ** (wireshark:14314) 20:27:56.787712 [Capture [36mMESSAGE[0m] -- File: "/tmp/wireshark_veth-pc12SS9Y3.pcapng"
+ ** (wireshark:14314) 20:27:58.484572 [Capture [36mMESSAGE[0m] -- Capture Stop ...
+ ** (wireshark:14314) 20:27:58.515629 [Capture [36mMESSAGE[0m] -- Capture stopped.
+ ** (wireshark:14314) 20:28:02.737116 [Capture [36mMESSAGE[0m] -- Capture Start ...
+ ** (wireshark:14314) 20:28:02.783899 [Capture [36mMESSAGE[0m] -- Capture started
+ ** (wireshark:14314) 20:28:02.783968 [Capture [36mMESSAGE[0m] -- File: "/tmp/wireshark_veth-pc1T5O9Y3.pcapng"
+
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:28:40][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mperf -c 10.0.0.1[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:28:40][0m [01;34m~/lab5[0m$ sudo ip netns exec pc2 iperf -c 10.0.0.1
+[?2004l------------------------------------------------------------
+Client connecting to 10.0.0.1, TCP port 5001
+TCP window size: 16.0 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.2 port 33734 connected with 10.0.0.1 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-10.0138 sec  15.8 GBytes  13.5 Gbits/sec
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:28:53][0m [01;34m~/lab5[0m$  ** (wireshark:14314) 20:28:54.414924 [Capture [36mMESSAGE[0m] -- Error message from child: "Not all the packets could be written to the file to which the capture was being saved
+("/tmp/wireshark_veth-pc1T5O9Y3.pcapng") because there is no space left on the file system
+on which that file resides.", "You will need to free up space on that file system or put the capture file on a different file system."
+ ** (wireshark:14314) 20:29:50.988319 [Capture [36mMESSAGE[0m] -- Capture stopped.
+
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:30:02][0m [01;34m~/lab5[0m$ [7msudo rm -f /tmp/wiresha[27m[7mr[27m[7mk_*[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:30:02][0m [01;34m~/lab5[0m$ sudo rm -f /tmp/wireshark_*
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:30:05][0m [01;34m~/lab5[0m$ [7mdf -h /tmp[27mdf -h /tmp
+[?2004lFilesystem      Size  Used Avail Use% Mounted on
+tmpfs           3.8G  3.8G     0 100% /tmp
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:30:09][0m [01;34m~/lab5[0m$ [7msudo pkill dumpcap[27msudo pkill dumpcap
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:30:39][0m [01;34m~/lab5[0m$ [7mdf -h /tmp[27mdf -h /tmp
+[?2004lFilesystem      Size  Used Avail Use% Mounted on
+tmpfs           3.8G  3.8G     0 100% /tmp
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:30:43][0m [01;34m~/lab5[0m$ [7msudo du -sh /tmp/* 2>/d[27m[7me[27m[7mv/null | sort -h | tail -5[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:30:43][0m [01;34m~/lab5[0m$ sudo du -sh /tmp/* 2>/dev/null | sort -h | tail -5
+[?2004l0	/tmp/systemd-private-5bcd2b14bd614dc6a0eca2ae7d9639cd-systemd-logind.service-MByzzD
+0	/tmp/systemd-private-5bcd2b14bd614dc6a0eca2ae7d9639cd-wsl-pro.service-VIqlHI
+4.0K	/tmp/dhcl.leases
+4.0K	/tmp/lA
+4.0K	/tmp/lB
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:30:50][0m [01;34m~/lab5[0m$ [7msudo pkill -9 wireshark[27m [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo pkill -9 wireshark [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Kk
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:31:13][0m [01;34m~/lab5[0m$ [7msudo pkill -9 dumpcap[27msudo pkill -9 dumpcap
+[?2004l[1]+  Killed                     sudo wireshark
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:31:17][0m [01;34m~/lab5[0m$ [7mdf -h /tmp[27mdf -h /tmp
+[?2004lFilesystem      Size  Used Avail Use% Mounted on
+tmpfs           3.8G   12K  3.8G   1% /tmp
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:31:23][0m [01;34m~/lab5[0m$ [7msudo wireshark &[27msudo wireshark &
+[?2004l[1] 14504
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:37:21][0m [01;34m~/lab5[0m$  ** (wireshark:14507) 20:38:08.098040 [Capture [36mMESSAGE[0m] -- Capture Start ...
+ ** (wireshark:14507) 20:38:08.152484 [Capture [36mMESSAGE[0m] -- Capture started
+ ** (wireshark:14507) 20:38:08.152574 [Capture [36mMESSAGE[0m] -- File: "/tmp/wireshark_eth029GLZ3.pcapng"
+ ** (wireshark:14507) 20:38:19.561131 [Capture [36mMESSAGE[0m] -- Capture Stop ...
+ ** (wireshark:14507) 20:38:19.595652 [Capture [36mMESSAGE[0m] -- Capture stopped.
+ ** (wireshark:14507) 20:38:40.242876 [Capture [36mMESSAGE[0m] -- Capture Start ...
+ ** (wireshark:14507) 20:38:40.275583 [Capture [36mMESSAGE[0m] -- Capture started
+ ** (wireshark:14507) 20:38:40.275665 [Capture [36mMESSAGE[0m] -- File: "/tmp/wireshark_veth-pc1M5HIZ3.pcapng"
+
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:39:26][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mperf -c 10.0.0.1[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:39:26][0m [01;34m~/lab5[0m$ sudo ip netns exec pc2 iperf -c 10.0.0.1
+[?2004l------------------------------------------------------------
+Client connecting to 10.0.0.1, TCP port 5001
+TCP window size: 16.0 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.2 port 48338 connected with 10.0.0.1 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-10.0191 sec  21.6 GBytes  18.5 Gbits/sec
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:39:38][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mperf -c 10.0.0.1 -i 1[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:39:38][0m [01;34m~/lab5[0m$ sudo ip netns exec pc2 iperf -c 10.0.0.1 -i 1
+[?2004l------------------------------------------------------------
+Client connecting to 10.0.0.1, TCP port 5001
+TCP window size: 16.0 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.2 port 43314 connected with 10.0.0.1 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-1.0000 sec  2.25 GBytes  19.3 Gbits/sec
+[  1] 1.0000-2.0000 sec  2.24 GBytes  19.2 Gbits/sec
+[  1] 2.0000-3.0000 sec  2.19 GBytes  18.9 Gbits/sec
+[  1] 3.0000-4.0000 sec  2.20 GBytes  18.9 Gbits/sec
+[  1] 4.0000-5.0000 sec  2.22 GBytes  19.1 Gbits/sec
+[  1] 5.0000-6.0000 sec  2.16 GBytes  18.6 Gbits/sec
+[  1] 6.0000-7.0000 sec  2.12 GBytes  18.2 Gbits/sec
+[  1] 7.0000-8.0000 sec  2.21 GBytes  19.0 Gbits/sec
+[  1] 8.0000-9.0000 sec  2.19 GBytes  18.8 Gbits/sec
+[  1] 9.0000-10.0000 sec  2.06 GBytes  17.7 Gbits/sec
+[  1] 0.0000-10.0034 sec  21.8 GBytes  18.8 Gbits/sec
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:39:57][0m [01;34m~/lab5[0m$  ** (wireshark:14507) 20:40:22.941564 [Capture [36mMESSAGE[0m] -- Capture Stop ...
+ ** (wireshark:14507) 20:40:22.963275 [Capture [36mMESSAGE[0m] -- Capture stopped.
+ ** (wireshark:14507) 20:53:37.388050 [Capture [36mMESSAGE[0m] -- Capture Start ...
+ ** (wireshark:14507) 20:53:37.508016 [Capture [36mMESSAGE[0m] -- Capture started
+ ** (wireshark:14507) 20:53:37.508134 [Capture [36mMESSAGE[0m] -- File: "/tmp/wireshark_veth-pc1QA0EZ3.pcapng"
+
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:53:54][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mperf -c 10.0.0.1 -u[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:53:54][0m [01;34m~/lab5[0m$ sudo ip netns exec pc2 iperf -c 10.0.0.1 -u
+[?2004l------------------------------------------------------------
+Client connecting to 10.0.0.1, UDP port 5001
+Sending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.2 port 53997 connected with 10.0.0.1 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-10.0156 sec  1.25 MBytes  1.05 Mbits/sec
+[  1] Sent 895 datagrams
+[  1] Server Report:
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  1] 0.0000-10.0157 sec  1.25 MBytes  1.05 Mbits/sec   0.000 ms 0/894 (0%)
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:54:06][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mperf -c 10.0.0.1 -u -i 1[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:54:06][0m [01;34m~/lab5[0m$ sudo ip netns exec pc2 iperf -c 10.0.0.1 -u -i 1
+[?2004l------------------------------------------------------------
+Client connecting to 10.0.0.1, UDP port 5001
+Sending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.2 port 59981 connected with 10.0.0.1 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-1.0000 sec   129 KBytes  1.06 Mbits/sec
+[  1] 1.0000-2.0000 sec   128 KBytes  1.05 Mbits/sec
+[  1] 2.0000-3.0000 sec   128 KBytes  1.05 Mbits/sec
+[  1] 3.0000-4.0000 sec   128 KBytes  1.05 Mbits/sec
+[  1] 4.0000-5.0000 sec   128 KBytes  1.05 Mbits/sec
+[  1] 5.0000-6.0000 sec   128 KBytes  1.05 Mbits/sec
+[  1] 6.0000-7.0000 sec   129 KBytes  1.06 Mbits/sec
+[  1] 7.0000-8.0000 sec   128 KBytes  1.05 Mbits/sec
+[  1] 8.0000-9.0000 sec   128 KBytes  1.05 Mbits/sec
+[  1] 9.0000-10.0000 sec   128 KBytes  1.05 Mbits/sec
+[  1] 0.0000-10.0156 sec  1.25 MBytes  1.05 Mbits/sec
+[  1] Sent 895 datagrams
+[  1] Server Report:
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  1] 0.0000-10.0156 sec  1.25 MBytes  1.05 Mbits/sec   0.000 ms 0/894 (0%)
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:54:31][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mperf -c 10.0.0.1 -u -t 3 -l 500[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:54:31][0m [01;34m~/lab5[0m$ sudo ip netns exec pc2 iperf -c 10.0.0.1 -u -t 3 -l 500
+[?2004l------------------------------------------------------------
+Client connecting to 10.0.0.1, UDP port 5001
+Sending 500 byte datagrams, IPG target: 0.00 us (kalman adjust)
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.2 port 55077 connected with 10.0.0.1 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-3.0063 sec   385 KBytes  1.05 Mbits/sec
+[  1] Sent 790 datagrams
+[  1] Server Report:
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  1] 0.0000-3.0063 sec   385 KBytes  1.05 Mbits/sec   0.000 ms 0/789 (0%)
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:55:03][0m [01;34m~/lab5[0m$  ** (wireshark:14507) 20:55:16.315195 [Capture [36mMESSAGE[0m] -- Capture Stop ...
+ ** (wireshark:14507) 20:55:16.347321 [Capture [36mMESSAGE[0m] -- Capture stopped.
+
+[?2004l[1]+  Done                       sudo wireshark
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:57:15][0m [01;34m~/lab5[0m$ [7msudo pkill dumpcap[27msudo pkill dumpcap
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:57:18][0m [01;34m~/lab5[0m$ [7mnano bashTCP[27mnano bashTCP
+[?2004l[?2004h[?1049h[22;0;0t[1;41r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[39;33H(B[0;7m[ New File ](B[m[H(B[0;7m  GNU nano 8.7.1                      bashTCP                               [1;75H(B[m[40d(B[0;7m^G(B[m Help[40;16H(B[0;7m^O(B[m Write Out   (B[0;7m^F(B[m Where Is    (B[0;7m^K(B[m Cut[40;61H(B[0;7m^T(B[m Execute[41d(B[0;7m^X(B[m Exit[41;16H(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste[61G(B[0;7m^J(B[m Justify[2d[?12l[?25h[?25l[1;47H(B[0;7m*[39d(B[m[K[1;75H[2d[36m#!/bin/bash[3d[39m(B[mprint_usage() {[4;9Hecho "Usage: $0 ip_addr device"[5d}[6dif [ $# -ne 2 ]; then[7decho "Error: Too few arguments" >&2[8dprint_usage[9dexit 1[10dfi[11diperf -c $1 -i 1 -t 120 -f m | tee tcp_$2.txt[?12l[?25h[?25l[40;16H(B[0;7mM-D(B[m DOS Format (B[0;7mM-A(B[m Append     (B[0;7mM-B(B[m Backup File(B[0;7m^T(B[m Browse[K[41;2H(B[0;7mC(B[m Cancel[16G(B[0;7mM-M(B[m Mac Format (B[0;7mM-P(B[m Prepend    (B[0;7m^Q(B[m Discard buffer[K[40;70H[A(B[0;7mWrite to File: bashTCP                                                      [39;23H(B[m[?12l[?25h[?25l[39;31H[1K (B[0;7m[ Writing... ](B[m[K[1;47H(B[0;7m [75G(B[m[39;30H(B[0;7m[ Wrote 10 lines ](B[m[40;16H(B[0;7m^O(B[m Write Out   (B[0;7m^F(B[m Where Is    (B[0;7m^K(B[m Cut         (B[0;7m^T(B[m Execute[41;2H(B[0;7mX(B[m Exit  [16G(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste       (B[0;7m^J(B[m Justify[?12l[?25h[11;46H[?25l[39d[J[41d[?12l[?25h[41;1H[?1049l[23;0;0t[?1l>[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:58:22][0m [01;34m~/lab5[0m$ [7mchmod +x ./bashTCP[27mchmod +x ./bashTCP
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:58:28][0m [01;34m~/lab5[0m$ [7mcat bashTCP[27mcat bashTCP
+[?2004l#!/bin/bash
+print_usage() {
+        echo "Usage: $0 ip_addr device"
+}
+if [ $# -ne 2 ]; then
+echo "Error: Too few arguments" >&2
+print_usage
+exit 1
+fi
+iperf -c $1 -i 1 -t 120 -f m | tee tcp_$2.txt
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:58:34][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7m.[27m[7m/bashTCP 10.0.0.1 pc2[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 20:58:34][0m [01;34m~/lab5[0m$ sudo ip netns exec pc2 ./bashTCP 10.0.0.1 pc2
+[?2004l------------------------------------------------------------
+Client connecting to 10.0.0.1, TCP port 5001
+TCP window size: 16.0 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.2 port 34794 connected with 10.0.0.1 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-1.0000 sec  3422 MBytes  28703 Mbits/sec
+[  1] 1.0000-2.0000 sec  3483 MBytes  29221 Mbits/sec
+[  1] 2.0000-3.0000 sec  3487 MBytes  29249 Mbits/sec
+[  1] 3.0000-4.0000 sec  3446 MBytes  28907 Mbits/sec
+[  1] 4.0000-5.0000 sec  3468 MBytes  29094 Mbits/sec
+[  1] 5.0000-6.0000 sec  3496 MBytes  29331 Mbits/sec
+[  1] 6.0000-7.0000 sec  3520 MBytes  29529 Mbits/sec
+[  1] 7.0000-8.0000 sec  3538 MBytes  29679 Mbits/sec
+[  1] 8.0000-9.0000 sec  4034 MBytes  33838 Mbits/sec
+[  1] 9.0000-10.0000 sec  4351 MBytes  36502 Mbits/sec
+[  1] 10.0000-11.0000 sec  4114 MBytes  34513 Mbits/sec
+[  1] 11.0000-12.0000 sec  4214 MBytes  35347 Mbits/sec
+[  1] 12.0000-13.0000 sec  4352 MBytes  36511 Mbits/sec
+[  1] 13.0000-14.0000 sec  4412 MBytes  37007 Mbits/sec
+[  1] 14.0000-15.0000 sec  4380 MBytes  36739 Mbits/sec
+[  1] 15.0000-16.0000 sec  4434 MBytes  37198 Mbits/sec
+[  1] 16.0000-17.0000 sec  4400 MBytes  36912 Mbits/sec
+[  1] 17.0000-18.0000 sec  4322 MBytes  36257 Mbits/sec
+[  1] 18.0000-19.0000 sec  4196 MBytes  35200 Mbits/sec
+[  1] 19.0000-20.0000 sec  4443 MBytes  37272 Mbits/sec
+[  1] 20.0000-21.0000 sec  3797 MBytes  31852 Mbits/sec
+[  1] 21.0000-22.0000 sec  3556 MBytes  29832 Mbits/sec
+[  1] 22.0000-23.0000 sec  4440 MBytes  37246 Mbits/sec
+[  1] 23.0000-24.0000 sec  4432 MBytes  37177 Mbits/sec
+[  1] 24.0000-25.0000 sec  4256 MBytes  35698 Mbits/sec
+[  1] 25.0000-26.0000 sec  4321 MBytes  36244 Mbits/sec
+[  1] 26.0000-27.0000 sec  4288 MBytes  35966 Mbits/sec
+[  1] 27.0000-28.0000 sec  4164 MBytes  34930 Mbits/sec
+[  1] 28.0000-29.0000 sec  4302 MBytes  36087 Mbits/sec
+[  1] 29.0000-30.0000 sec  4369 MBytes  36653 Mbits/sec
+[  1] 30.0000-31.0000 sec  3757 MBytes  31518 Mbits/sec
+[  1] 31.0000-32.0000 sec  4446 MBytes  37292 Mbits/sec
+[  1] 32.0000-33.0000 sec  4325 MBytes  36283 Mbits/sec
+[  1] 33.0000-34.0000 sec  4360 MBytes  36577 Mbits/sec
+[  1] 34.0000-35.0000 sec  4098 MBytes  34380 Mbits/sec
+[  1] 35.0000-36.0000 sec  3800 MBytes  31877 Mbits/sec
+[  1] 36.0000-37.0000 sec  4240 MBytes  35567 Mbits/sec
+[  1] 37.0000-38.0000 sec  4521 MBytes  37926 Mbits/sec
+[  1] 38.0000-39.0000 sec  4261 MBytes  35745 Mbits/sec
+[  1] 39.0000-40.0000 sec  4126 MBytes  34613 Mbits/sec
+[  1] 40.0000-41.0000 sec  3637 MBytes  30509 Mbits/sec
+[  1] 41.0000-42.0000 sec  4252 MBytes  35665 Mbits/sec
+[  1] 42.0000-43.0000 sec  4345 MBytes  36446 Mbits/sec
+[  1] 43.0000-44.0000 sec  3691 MBytes  30962 Mbits/sec
+[  1] 44.0000-45.0000 sec  4124 MBytes  34590 Mbits/sec
+[  1] 45.0000-46.0000 sec  4350 MBytes  36489 Mbits/sec
+[  1] 46.0000-47.0000 sec  4302 MBytes  36090 Mbits/sec
+[  1] 47.0000-48.0000 sec  4124 MBytes  34597 Mbits/sec
+[  1] 48.0000-49.0000 sec  4434 MBytes  37191 Mbits/sec
+[  1] 49.0000-50.0000 sec  4263 MBytes  35760 Mbits/sec
+[  1] 50.0000-51.0000 sec  4407 MBytes  36966 Mbits/sec
+[  1] 51.0000-52.0000 sec  4313 MBytes  36181 Mbits/sec
+[  1] 52.0000-53.0000 sec  4361 MBytes  36580 Mbits/sec
+[  1] 53.0000-54.0000 sec  4323 MBytes  36262 Mbits/sec
+[  1] 54.0000-55.0000 sec  4291 MBytes  35999 Mbits/sec
+[  1] 55.0000-56.0000 sec  4424 MBytes  37114 Mbits/sec
+[  1] 56.0000-57.0000 sec  4012 MBytes  33652 Mbits/sec
+[  1] 57.0000-58.0000 sec  4251 MBytes  35658 Mbits/sec
+[  1] 58.0000-59.0000 sec  3981 MBytes  33398 Mbits/sec
+[  1] 59.0000-60.0000 sec  4201 MBytes  35238 Mbits/sec
+[  1] 60.0000-61.0000 sec  4090 MBytes  34310 Mbits/sec
+[  1] 61.0000-62.0000 sec  4322 MBytes  36258 Mbits/sec
+[  1] 62.0000-63.0000 sec  4342 MBytes  36423 Mbits/sec
+[  1] 63.0000-64.0000 sec  4383 MBytes  36769 Mbits/sec
+[  1] 64.0000-65.0000 sec  4263 MBytes  35764 Mbits/sec
+[  1] 65.0000-66.0000 sec  4308 MBytes  36139 Mbits/sec
+[  1] 66.0000-67.0000 sec  4311 MBytes  36161 Mbits/sec
+[  1] 67.0000-68.0000 sec  4290 MBytes  35984 Mbits/sec
+[  1] 68.0000-69.0000 sec  4339 MBytes  36401 Mbits/sec
+[  1] 69.0000-70.0000 sec  4500 MBytes  37751 Mbits/sec
+[  1] 70.0000-71.0000 sec  4306 MBytes  36123 Mbits/sec
+[  1] 71.0000-72.0000 sec  4388 MBytes  36806 Mbits/sec
+[  1] 72.0000-73.0000 sec  4491 MBytes  37672 Mbits/sec
+[  1] 73.0000-74.0000 sec  4325 MBytes  36279 Mbits/sec
+[  1] 74.0000-75.0000 sec  4372 MBytes  36672 Mbits/sec
+[  1] 75.0000-76.0000 sec  4483 MBytes  37606 Mbits/sec
+[  1] 76.0000-77.0000 sec  4423 MBytes  37101 Mbits/sec
+[  1] 77.0000-78.0000 sec  4345 MBytes  36451 Mbits/sec
+[  1] 78.0000-79.0000 sec  4203 MBytes  35257 Mbits/sec
+[  1] 79.0000-80.0000 sec  4311 MBytes  36164 Mbits/sec
+[  1] 80.0000-81.0000 sec  4371 MBytes  36666 Mbits/sec
+[  1] 81.0000-82.0000 sec  4472 MBytes  37517 Mbits/sec
+[  1] 82.0000-83.0000 sec  4239 MBytes  35557 Mbits/sec
+[  1] 83.0000-84.0000 sec  4293 MBytes  36013 Mbits/sec
+[  1] 84.0000-85.0000 sec  4236 MBytes  35532 Mbits/sec
+[  1] 85.0000-86.0000 sec  4158 MBytes  34879 Mbits/sec
+[  1] 86.0000-87.0000 sec  3821 MBytes  32051 Mbits/sec
+[  1] 87.0000-88.0000 sec  4203 MBytes  35259 Mbits/sec
+[  1] 88.0000-89.0000 sec  3708 MBytes  31109 Mbits/sec
+[  1] 89.0000-90.0000 sec  3661 MBytes  30708 Mbits/sec
+[  1] 90.0000-91.0000 sec  4148 MBytes  34792 Mbits/sec
+[  1] 91.0000-92.0000 sec  3690 MBytes  30953 Mbits/sec
+[  1] 92.0000-93.0000 sec  3662 MBytes  30719 Mbits/sec
+[  1] 93.0000-94.0000 sec  4212 MBytes  35329 Mbits/sec
+[  1] 94.0000-95.0000 sec  4107 MBytes  34452 Mbits/sec
+[  1] 95.0000-96.0000 sec  3941 MBytes  33058 Mbits/sec
+[  1] 96.0000-97.0000 sec  3477 MBytes  29169 Mbits/sec
+[  1] 97.0000-98.0000 sec  3878 MBytes  32528 Mbits/sec
+[  1] 98.0000-99.0000 sec  4426 MBytes  37129 Mbits/sec
+[  1] 99.0000-100.0000 sec  3977 MBytes  33360 Mbits/sec
+[  1] 100.0000-101.0000 sec  4104 MBytes  34425 Mbits/sec
+[  1] 101.0000-102.0000 sec  3859 MBytes  32371 Mbits/sec
+[  1] 102.0000-103.0000 sec  3368 MBytes  28251 Mbits/sec
+[  1] 103.0000-104.0000 sec  3766 MBytes  31593 Mbits/sec
+[  1] 104.0000-105.0000 sec  4142 MBytes  34748 Mbits/sec
+[  1] 105.0000-106.0000 sec  3499 MBytes  29351 Mbits/sec
+[  1] 106.0000-107.0000 sec  3515 MBytes  29485 Mbits/sec
+[  1] 107.0000-108.0000 sec  3624 MBytes  30397 Mbits/sec
+[  1] 108.0000-109.0000 sec  3971 MBytes  33308 Mbits/sec
+[  1] 109.0000-110.0000 sec  3568 MBytes  29928 Mbits/sec
+[  1] 110.0000-111.0000 sec  3852 MBytes  32317 Mbits/sec
+[  1] 111.0000-112.0000 sec  4115 MBytes  34516 Mbits/sec
+[  1] 112.0000-113.0000 sec  3587 MBytes  30092 Mbits/sec
+[  1] 113.0000-114.0000 sec  4173 MBytes  35005 Mbits/sec
+[  1] 114.0000-115.0000 sec  4214 MBytes  35349 Mbits/sec
+[  1] 115.0000-116.0000 sec  3719 MBytes  31197 Mbits/sec
+[  1] 116.0000-117.0000 sec  3863 MBytes  32406 Mbits/sec
+[  1] 117.0000-118.0000 sec  3558 MBytes  29844 Mbits/sec
+[  1] 118.0000-119.0000 sec  4035 MBytes  33849 Mbits/sec
+[  1] 119.0000-120.0000 sec  4205 MBytes  35277 Mbits/sec
+[  1] 0.0000-120.0051 sec  491667 MBytes  34369 Mbits/sec
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:01:04][0m [01;34m~/lab5[0m$ [7mnano plotTCP.gpi[27mnano plotTCP.gpi
+[?2004l[?2004h[?1049h[22;0;0t[1;41r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[39;33H(B[0;7m[ New File ](B[m[H(B[0;7m  GNU nano 8.7.1                    plotTCP.gpi                             [1;75H(B[m[40d(B[0;7m^G(B[m Help[40;16H(B[0;7m^O(B[m Write Out   (B[0;7m^F(B[m Where Is    (B[0;7m^K(B[m Cut[40;61H(B[0;7m^T(B[m Execute[41d(B[0;7m^X(B[m Exit[41;16H(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste[61G(B[0;7m^J(B[m Justify[2d[?12l[?25h[?25l[1;49H(B[0;7m*[39d(B[m[K[1;75H[2d[36m#!/usr/bin/gnuplot -persist[4d[39m(B[mset xlabel "Time, sec"[5dset ylabel "Mbit/sec"[7dfiles = system("ls -1 *.txt")[8dphone(f) = substr(f, 5, strlen(f) - 4)[10dplot \[11dfor [file in files] file \[12dusing ($3>8 ? $7 : $8) \[13devery ::6 \[14dtitle phone(file) \[15dwith lines[17dpause mouse close[?12l[?25h[?25l[40;16H(B[0;7mM-D(B[m DOS Format (B[0;7mM-A(B[m Append     (B[0;7mM-B(B[m Backup File(B[0;7m^T(B[m Browse[K[41;2H(B[0;7mC(B[m Cancel[16G(B[0;7mM-M(B[m Mac Format (B[0;7mM-P(B[m Prepend    (B[0;7m^Q(B[m Discard buffer[K[40;70H[A(B[0;7mWrite to File: plotTCP.gpi                                                  [39;27H(B[m[?12l[?25h[?25l    [1K (B[0;7m[ Writing... ](B[m[K[1;49H(B[0;7m [75G(B[m[39;30H(B[0;7m[ Wrote 16 lines ](B[m[40;16H(B[0;7m^O(B[m Write Out   (B[0;7m^F(B[m Where Is    (B[0;7m^K(B[m Cut         (B[0;7m^T(B[m Execute[41;2H(B[0;7mX(B[m Exit  [16G(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste       (B[0;7m^J(B[m Justify[?12l[?25h[17;18H[?25l[39d[J[41d[?12l[?25h[41;1H[?1049l[23;0;0t[?1l>[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:01:47][0m [01;34m~/lab5[0m$ [7mchmod +x plotTCP.gpi[27mchmod +x plotTCP.gpi
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:01:54][0m [01;34m~/lab5[0m$ [7m./plotTCP.gpi[27m./plotTCP.gpi
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:02:15][0m [01;34m~/lab5[0m$ [7msudo -v[27msudo -v
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:02:38][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mperf -c 10.0.0.1 -i 1 -t 60 -b 70G -l 65000 -u > udp_big.txt &[27m[Asudo ip netns exec pc2 iperf -c 10.0.0.1 -i 1 -t 60 -b 70G -l 65000 -u > udp_big.txt &
+[?2004l[1] 14773
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:02:47][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mperf -c 10.0.0.1 -i 1 -t 60 -b 70G -l 65000 -u > udp_big.txt &[27m[Asudo ip netns exec pc2 iperf -c 10.0.0.1 -i 1 -t 60 -b 70G -l 65000 -u > udp_big.txt &
+[?2004l[2] 14780
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:02:55][0m [01;34m~/lab5[0m$ [7msudo pkill -f "iperf -c[27m[7m"[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:02:55][0m [01;34m~/lab5[0m$ sudo pkill -f "iperf -c"
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:03:28][0m [01;34m~/lab5[0m$ [7mpgrep -a iperf[27mpgrep -a iperf
+[?2004l14769 iperf -s -u -l 65000
+[1]-  Done                       sudo ip netns exec pc2 iperf -c 10.0.0.1 -i 1 -t 60 -b 70G -l 65000 -u > udp_big.txt
+[2]+  Done                       sudo ip netns exec pc2 iperf -c 10.0.0.1 -i 1 -t 60 -b 70G -l 65000 -u > udp_big.txt
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:03:32][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mperf -c 10.0.0.1 -i 1 -t 60 -b 70G -l 65000 -u > udp_big.txt &[27m[Asudo ip netns exec pc2 iperf -c 10.0.0.1 -i 1 -t 60 -b 70G -l 65000 -u > udp_big.txt &
+[?2004l[1] 14792
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:03:53][0m [01;34m~/lab5[0m$ [7mping -c 5 google.com[27mping -c 5 google.com
+[?2004lPING google.com (142.250.120.100) 56(84) bytes of data.
+64 bytes from zo-in-f100.1e100.net (142.250.120.100): icmp_seq=1 ttl=109 time=45.7 ms
+64 bytes from zo-in-f100.1e100.net (142.250.120.100): icmp_seq=2 ttl=109 time=35.8 ms
+64 bytes from zo-in-f100.1e100.net (142.250.120.100): icmp_seq=3 ttl=109 time=36.1 ms
+64 bytes from zo-in-f100.1e100.net (142.250.120.100): icmp_seq=4 ttl=109 time=35.5 ms
+64 bytes from zo-in-f100.1e100.net (142.250.120.100): icmp_seq=5 ttl=109 time=38.6 ms
+
+--- google.com ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4006ms
+rtt min/avg/max/mdev = 35.500/38.320/45.686/3.842 ms
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:04:13][0m [01;34m~/lab5[0m$ [7mfree -h[27mfree -h
+[?2004l               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       681Mi       6.3Gi       5.3Mi       623Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:04:22][0m [01;34m~/lab5[0m$ [7mvmstat 1 30 | tee vmsta[27m[7mt[27m[7m_udp_big.txt[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:04:22][0m [01;34m~/lab5[0m$ vmstat 1 30 | tee vmstat_udp_big.txt
+[?2004lprocs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 2  0      0 6610036  13996 624056    0    0   160   939  515    0  1  1 99  0  0  0
+ 1  0      0 6610108  13996 624104    0    0     0     0 14316 26653  0  7 93  0  0  0
+ 1  0      0 6610108  13996 624104    0    0     0     0 14294 26424  0  7 93  0  0  0
+ 1  0      0 6610280  13996 624104    0    0     0     0 14265 26508  0  7 93  0  0  0
+ 1  0      0 6610312  13996 624104    0    0     0     0 14233 26449  0  7 93  0  0  0
+ 1  0      0 6610448  13996 624104    0    0     0     0 14209 26501  0  7 93  0  0  0
+ 1  0      0 6610224  14012 624104    0    0     0    56 14358 26588  0  7 93  0  0  0
+ 2  0      0 6610224  14012 624104    0    0     0     0 14273 26578  0  7 93  0  0  0
+ 1  0      0 6610480  14012 624104    0    0     0     0 14338 26660  0  7 93  0  0  0
+ 1  0      0 6610480  14012 624104    0    0     0     0 14302 26570  0  7 93  0  0  0
+ 2  0      0 6610480  14012 624104    0    0     0     0 14184 26460  0  7 93  0  0  0
+ 1  0      0 6610256  14012 624104    0    0     0     0 14217 26546  0  7 93  0  0  0
+ 1  0      0 6610256  14020 624104    0    0     0    24 14287 26657  0  7 93  0  0  0
+ 2  0      0 6610256  14020 624104    0    0     0     0 14275 26582  0  7 93  0  0  0
+ 1  0      0 6610256  14020 624104    0    0     0     0 14344 26512  0  7 93  0  0  0
+ 2  0      0 6610256  14020 624104    0    0     0     0 14308 26506  0  7 93  0  0  0
+ 1  0      0 6610264  14020 624104    0    0     0     0 14266 26339  0  7 93  0  0  0
+ 1  0      0 6610344  14028 624096    0    0     0    12 14330 26465  0  7 93  0  0  0
+ 2  0      0 6610344  14028 624104    0    0     0     0 14161 26376  0  7 93  0  0  0
+ 1  0      0 6610344  14028 624104    0    0     0     0 14136 26210  0  7 93  0  0  0
+ 2  0      0 6610344  14028 624104    0    0     0     0 14302 26448  0  7 93  0  0  0
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 2  0      0 6610344  14028 624104    0    0     0     0 14300 26511  0  7 93  0  0  0
+ 1  0      0 6610096  14028 624104    0    0     0     0 14318 26534  0  7 93  0  0  0
+ 1  0      0 6609620  14036 624104    0    0     0    24 14309 26540  0  7 93  0  0  0
+ 2  0      0 6609620  14036 624104    0    0     0     0 14359 26700  0  7 93  0  0  0
+ 1  0      0 6609620  14036 624104    0    0     0    52 14411 26767  0  7 93  0  0  0
+ 0  0      0 6613492  14044 624104    0    0     0    24  450  355  0  0 100  0  0  0
+ 0  0      0 6613500  14044 624104    0    0     0     4  121   78  0  0 100  0  0  0
+ 0  0      0 6613500  14044 624104    0    0     0    88  123   76  0  0 100  0  0  0
+ 0  0      0 6613500  14044 624104    0    0     0     0  149   94  0  0 100  0  0  0
+[1]+  Done                       sudo ip netns exec pc2 iperf -c 10.0.0.1 -i 1 -t 60 -b 70G -l 65000 -u > udp_big.txt
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:04:57][0m [01;34m~/lab5[0m$ [7msleep 20[27msleep 20
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:05:50][0m [01;34m~/lab5[0m$ [7mcat udp_big.txt[27mcat udp_big.txt
+[?2004l------------------------------------------------------------
+Client connecting to 10.0.0.1, UDP port 5001
+Sending 65000 byte datagrams, IPG target: 0.00 us (kalman adjust)
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.2 port 37004 connected with 10.0.0.1 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-1.0000 sec   788 MBytes  6.61 Gbits/sec
+[  1] 1.0000-2.0000 sec   789 MBytes  6.62 Gbits/sec
+[  1] 2.0000-3.0000 sec   779 MBytes  6.54 Gbits/sec
+[  1] 3.0000-4.0000 sec   781 MBytes  6.55 Gbits/sec
+[  1] 4.0000-5.0000 sec   788 MBytes  6.61 Gbits/sec
+[  1] 5.0000-6.0000 sec   793 MBytes  6.65 Gbits/sec
+[  1] 6.0000-7.0000 sec   789 MBytes  6.62 Gbits/sec
+[  1] 7.0000-8.0000 sec   796 MBytes  6.68 Gbits/sec
+[  1] 8.0000-9.0000 sec   794 MBytes  6.66 Gbits/sec
+[  1] 9.0000-10.0000 sec   798 MBytes  6.70 Gbits/sec
+[  1] 10.0000-11.0000 sec   796 MBytes  6.67 Gbits/sec
+[  1] 11.0000-12.0000 sec   779 MBytes  6.54 Gbits/sec
+[  1] 12.0000-13.0000 sec   803 MBytes  6.74 Gbits/sec
+[  1] 13.0000-14.0000 sec   799 MBytes  6.70 Gbits/sec
+[  1] 14.0000-15.0000 sec   798 MBytes  6.69 Gbits/sec
+[  1] 15.0000-16.0000 sec   799 MBytes  6.70 Gbits/sec
+[  1] 16.0000-17.0000 sec   803 MBytes  6.73 Gbits/sec
+[  1] 17.0000-18.0000 sec   802 MBytes  6.72 Gbits/sec
+[  1] 18.0000-19.0000 sec   809 MBytes  6.78 Gbits/sec
+[  1] 19.0000-20.0000 sec   807 MBytes  6.77 Gbits/sec
+[  1] 20.0000-21.0000 sec   803 MBytes  6.74 Gbits/sec
+[  1] 21.0000-22.0000 sec   794 MBytes  6.66 Gbits/sec
+[  1] 22.0000-23.0000 sec   798 MBytes  6.70 Gbits/sec
+[  1] 23.0000-24.0000 sec   805 MBytes  6.75 Gbits/sec
+[  1] 24.0000-25.0000 sec   791 MBytes  6.64 Gbits/sec
+[  1] 25.0000-26.0000 sec   796 MBytes  6.68 Gbits/sec
+[  1] 26.0000-27.0000 sec   799 MBytes  6.70 Gbits/sec
+[  1] 27.0000-28.0000 sec   801 MBytes  6.72 Gbits/sec
+[  1] 28.0000-29.0000 sec   803 MBytes  6.73 Gbits/sec
+[  1] 29.0000-30.0000 sec   801 MBytes  6.72 Gbits/sec
+[  1] 30.0000-31.0000 sec   786 MBytes  6.59 Gbits/sec
+[  1] 31.0000-32.0000 sec   770 MBytes  6.46 Gbits/sec
+[  1] 32.0000-33.0000 sec   768 MBytes  6.44 Gbits/sec
+[  1] 33.0000-34.0000 sec   778 MBytes  6.53 Gbits/sec
+[  1] 34.0000-35.0000 sec   782 MBytes  6.56 Gbits/sec
+[  1] 35.0000-36.0000 sec   803 MBytes  6.74 Gbits/sec
+[  1] 36.0000-37.0000 sec   798 MBytes  6.69 Gbits/sec
+[  1] 37.0000-38.0000 sec   799 MBytes  6.70 Gbits/sec
+[  1] 38.0000-39.0000 sec   799 MBytes  6.70 Gbits/sec
+[  1] 39.0000-40.0000 sec   799 MBytes  6.70 Gbits/sec
+[  1] 40.0000-41.0000 sec   801 MBytes  6.72 Gbits/sec
+[  1] 41.0000-42.0000 sec   803 MBytes  6.74 Gbits/sec
+[  1] 42.0000-43.0000 sec   805 MBytes  6.75 Gbits/sec
+[  1] 43.0000-44.0000 sec   802 MBytes  6.72 Gbits/sec
+[  1] 44.0000-45.0000 sec   799 MBytes  6.70 Gbits/sec
+[  1] 45.0000-46.0000 sec   801 MBytes  6.72 Gbits/sec
+[  1] 46.0000-47.0000 sec   804 MBytes  6.74 Gbits/sec
+[  1] 47.0000-48.0000 sec   801 MBytes  6.72 Gbits/sec
+[  1] 48.0000-49.0000 sec   802 MBytes  6.73 Gbits/sec
+[  1] 49.0000-50.0000 sec   800 MBytes  6.71 Gbits/sec
+[  1] 50.0000-51.0000 sec   796 MBytes  6.68 Gbits/sec
+[  1] 51.0000-52.0000 sec   798 MBytes  6.69 Gbits/sec
+[  1] 52.0000-53.0000 sec   799 MBytes  6.70 Gbits/sec
+[  1] 53.0000-54.0000 sec   791 MBytes  6.64 Gbits/sec
+[  1] 54.0000-55.0000 sec   795 MBytes  6.66 Gbits/sec
+[  1] 55.0000-56.0000 sec   800 MBytes  6.71 Gbits/sec
+[  1] 56.0000-57.0000 sec   802 MBytes  6.73 Gbits/sec
+[  1] 57.0000-58.0000 sec   801 MBytes  6.72 Gbits/sec
+[  1] 58.0000-59.0000 sec   807 MBytes  6.77 Gbits/sec
+[  1] 59.0000-60.0000 sec   807 MBytes  6.77 Gbits/sec
+[  1] 0.0000-60.0001 sec  46.7 GBytes  6.68 Gbits/sec
+[  1] Sent 770730 datagrams
+[  1] Server Report:
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  1] 0.0000-60.0001 sec  46.6 GBytes  6.67 Gbits/sec   0.000 ms 595/770729 (0%)
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:05:56][0m [01;34m~/lab5[0m$ [7msudo -v[27msudo -v
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:06:40][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mperf -c 10.0.0.1 -i 1 -t 60 -b 3G -l 1000 -u > udp_small.txt &[27m[Asudo ip netns exec pc2 iperf -c 10.0.0.1 -i 1 -t 60 -b 3G -l 1000 -u > udp_small.txt &
+[?2004l[1] 14811
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:06:44][0m [01;34m~/lab5[0m$ [7mping -c 5 google.com[27mping -c 5 google.com
+[?2004lPING google.com (142.250.120.100) 56(84) bytes of data.
+64 bytes from zo-in-f100.1e100.net (142.250.120.100): icmp_seq=1 ttl=109 time=36.6 ms
+64 bytes from zo-in-f100.1e100.net (142.250.120.100): icmp_seq=2 ttl=109 time=41.0 ms
+64 bytes from zo-in-f100.1e100.net (142.250.120.100): icmp_seq=3 ttl=109 time=61.6 ms
+64 bytes from zo-in-f100.1e100.net (142.250.120.100): icmp_seq=4 ttl=109 time=114 ms
+64 bytes from zo-in-f100.1e100.net (142.250.120.100): icmp_seq=5 ttl=109 time=185 ms
+
+--- google.com ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4005ms
+rtt min/avg/max/mdev = 36.643/87.642/184.742/55.831 ms
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:06:53][0m [01;34m~/lab5[0m$ [7mtop -b -n 1 | head -15[27mtop -b -n 1 | head -15
+[?2004ltop - 21:07:05 up  6:53,  1 user,  load average: 0.85, 0.68, 0.52
+Tasks:  44 total,   1 running,  43 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.6 us,  5.8 sy,  0.0 ni, 89.5 id,  0.0 wa,  0.0 hi,  4.1 si,  0.0 st 
+MiB Mem :   7609.9 total,   6455.0 free,    683.0 used,    623.6 buff/cache     
+MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   6926.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  14814 root      20   0  157540   7368   4208 S  90.9   0.1   0:21.01 iperf
+  14807 oksana    20   0  231272   7376   4196 S  45.5   0.1   0:08.17 iperf
+      1 root      20   0   24888  15856  11564 S   0.0   0.2   0:04.54 systemd
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.06 init-sy+
+      3 root      20   0    3680   2216   2120 S   0.0   0.0   0:00.00 init-wa+
+      8 root      20   0    4164   2768   2316 S   0.0   0.0   0:00.82 init
+     48 root      19  -1   50780  19608  18180 S   0.0   0.3   0:02.36 systemd+
+     90 root      20   0   35072  12152   9156 S   0.0   0.2   0:05.09 systemd+
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:07:05][0m [01;34m~/lab5[0m$ [7mvmstat 1 30 | tee vmsta[27m[7mt[27m[7m_udp_small.txt[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:07:05][0m [01;34m~/lab5[0m$ vmstat 1 30 | tee vmstat_udp_small.txt
+[?2004lprocs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 3  0      0 6613152  14440 624264    0    0   159   933  609    0  1  1 99  0  0  0
+ 2  0      0 6613112  14440 624268    0    0     0     0 65098 136899  1  8 92  0  0  0
+ 1  0      0 6613112  14440 624268    0    0     0     0 65518 137514  0  8 92  0  0  0
+ 1  0      0 6613112  14440 624268    0    0     0     4 66247 139024  0  8 92  0  0  0
+ 1  0      0 6613112  14448 624272    0    0     0   140 66962 139849  0  8 92  0  0  0
+ 1  0      0 6613112  14448 624272    0    0     0     4 67438 140509  0  8 92  0  0  0
+ 1  0      0 6613112  14448 624272    0    0     0     0 67374 140881  0  8 92  0  0  0
+ 1  0      0 6613112  14448 624272    0    0     0     0 66866 140435  0  8 92  0  0  0
+ 1  0      0 6613112  14448 624272    0    0     0     0 66296 139046  1  8 92  0  0  0
+ 1  0      0 6613112  14448 624272    0    0     0     0 64573 138626  0  8 92  0  0  0
+ 1  0      0 6613112  14456 624264    0    0     0    40 64698 141614  1  8 92  0  0  0
+ 2  0      0 6613112  14456 624272    0    0     0     0 65730 139458  1  8 92  0  0  0
+ 2  0      0 6613368  14456 624272    0    0     0     0 62038 136808  1  8 91  0  0  0
+ 1  0      0 6613368  14456 624272    0    0     0     0 65413 141247  1  8 92  0  0  0
+ 1  0      0 6613368  14456 624272    0    0     0     0 64521 143455  1  8 91  0  0  0
+ 1  0      0 6613368  14464 624264    0    0     0    16 67440 142516  1  8 92  0  0  0
+ 3  0      0 6613368  14464 624272    0    0     0     0 65637 139397  1  8 92  0  0  0
+ 2  0      0 6613368  14464 624272    0    0     0     0 66198 140816  0  9 91  0  0  0
+ 1  0      0 6613368  14464 624272    0    0     0     0 66708 141929  1  8 92  0  0  0
+ 1  0      0 6613368  14464 624272    0    0     0     0 65027 137295  0  8 92  0  0  0
+ 2  1      0 6613368  14468 624272    0    0     0    24 64878 138075  0  8 91  0  0  0
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 3  0      0 6613368  14472 624276    0    0     0     4 65851 142053  1  8 92  0  0  0
+ 2  0      0 6613368  14472 624276    0    0     0     0 65218 140473  0  8 92  0  0  0
+ 1  0      0 6613368  14472 624276    0    0     0     0 64430 140182  1  8 91  0  0  0
+ 2  0      0 6613368  14472 624276    0    0     0     0 64923 138883  0  8 92  0  0  0
+ 1  0      0 6613368  14472 624276    0    0     0     0 64554 136184  0  8 92  0  0  0
+ 2  0      0 6613368  14480 624276    0    0     0    16 65817 138146  1  8 92  0  0  0
+ 2  0      0 6613368  14480 624276    0    0     0     0 66416 139102  0  8 92  0  0  0
+ 1  0      0 6613368  14480 624276    0    0     0     4 68451 142841  0  8 92  0  0  0
+ 0  0      0 6621384  14480 624276    0    0     0     0 14831 31276  0  2 98  0  0  0
+[1]+  Done                       sudo ip netns exec pc2 iperf -c 10.0.0.1 -i 1 -t 60 -b 3G -l 1000 -u > udp_small.txt
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:07:45][0m [01;34m~/lab5[0m$ [7msleep 20[27msleep 20
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:08:37][0m [01;34m~/lab5[0m$ [7mcat udp_small.txt[27mcat udp_small.txt
+[?2004l------------------------------------------------------------
+Client connecting to 10.0.0.1, UDP port 5001
+Sending 1000 byte datagrams, IPG target: 0.00 us (kalman adjust)
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.2 port 49337 connected with 10.0.0.1 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-1.0000 sec   152 MBytes  1.28 Gbits/sec
+[  1] 1.0000-2.0000 sec   147 MBytes  1.24 Gbits/sec
+[  1] 2.0000-3.0000 sec   154 MBytes  1.29 Gbits/sec
+[  1] 3.0000-4.0000 sec   153 MBytes  1.28 Gbits/sec
+[  1] 4.0000-5.0000 sec   152 MBytes  1.27 Gbits/sec
+[  1] 5.0000-6.0000 sec   151 MBytes  1.26 Gbits/sec
+[  1] 6.0000-7.0000 sec   152 MBytes  1.28 Gbits/sec
+[  1] 7.0000-8.0000 sec   153 MBytes  1.28 Gbits/sec
+[  1] 8.0000-9.0000 sec   149 MBytes  1.25 Gbits/sec
+[  1] 9.0000-10.0000 sec   148 MBytes  1.24 Gbits/sec
+[  1] 10.0000-11.0000 sec   162 MBytes  1.36 Gbits/sec
+[  1] 11.0000-12.0000 sec   168 MBytes  1.41 Gbits/sec
+[  1] 12.0000-13.0000 sec   165 MBytes  1.38 Gbits/sec
+[  1] 13.0000-14.0000 sec   157 MBytes  1.32 Gbits/sec
+[  1] 14.0000-15.0000 sec   156 MBytes  1.31 Gbits/sec
+[  1] 15.0000-16.0000 sec   153 MBytes  1.28 Gbits/sec
+[  1] 16.0000-17.0000 sec   150 MBytes  1.26 Gbits/sec
+[  1] 17.0000-18.0000 sec   142 MBytes  1.19 Gbits/sec
+[  1] 18.0000-19.0000 sec   154 MBytes  1.30 Gbits/sec
+[  1] 19.0000-20.0000 sec   148 MBytes  1.25 Gbits/sec
+[  1] 20.0000-21.0000 sec   152 MBytes  1.27 Gbits/sec
+[  1] 21.0000-22.0000 sec   153 MBytes  1.29 Gbits/sec
+[  1] 22.0000-23.0000 sec   148 MBytes  1.24 Gbits/sec
+[  1] 23.0000-24.0000 sec   163 MBytes  1.36 Gbits/sec
+[  1] 24.0000-25.0000 sec   169 MBytes  1.41 Gbits/sec
+[  1] 25.0000-26.0000 sec   158 MBytes  1.33 Gbits/sec
+[  1] 26.0000-27.0000 sec   160 MBytes  1.34 Gbits/sec
+[  1] 27.0000-28.0000 sec   152 MBytes  1.28 Gbits/sec
+[  1] 28.0000-29.0000 sec   151 MBytes  1.27 Gbits/sec
+[  1] 29.0000-30.0000 sec   153 MBytes  1.28 Gbits/sec
+[  1] 30.0000-31.0000 sec   149 MBytes  1.25 Gbits/sec
+[  1] 31.0000-32.0000 sec   149 MBytes  1.25 Gbits/sec
+[  1] 32.0000-33.0000 sec   146 MBytes  1.23 Gbits/sec
+[  1] 33.0000-34.0000 sec   147 MBytes  1.24 Gbits/sec
+[  1] 34.0000-35.0000 sec   150 MBytes  1.26 Gbits/sec
+[  1] 35.0000-36.0000 sec   148 MBytes  1.24 Gbits/sec
+[  1] 36.0000-37.0000 sec   146 MBytes  1.22 Gbits/sec
+[  1] 37.0000-38.0000 sec   151 MBytes  1.26 Gbits/sec
+[  1] 38.0000-39.0000 sec   148 MBytes  1.24 Gbits/sec
+[  1] 39.0000-40.0000 sec   148 MBytes  1.24 Gbits/sec
+[  1] 40.0000-41.0000 sec   154 MBytes  1.29 Gbits/sec
+[  1] 41.0000-42.0000 sec   152 MBytes  1.28 Gbits/sec
+[  1] 42.0000-43.0000 sec   150 MBytes  1.26 Gbits/sec
+[  1] 43.0000-44.0000 sec   152 MBytes  1.28 Gbits/sec
+[  1] 44.0000-45.0000 sec   152 MBytes  1.27 Gbits/sec
+[  1] 45.0000-46.0000 sec   158 MBytes  1.33 Gbits/sec
+[  1] 46.0000-47.0000 sec   148 MBytes  1.25 Gbits/sec
+[  1] 47.0000-48.0000 sec   152 MBytes  1.27 Gbits/sec
+[  1] 48.0000-49.0000 sec   149 MBytes  1.25 Gbits/sec
+[  1] 49.0000-50.0000 sec   149 MBytes  1.25 Gbits/sec
+[  1] 50.0000-51.0000 sec   147 MBytes  1.23 Gbits/sec
+[  1] 51.0000-52.0000 sec   151 MBytes  1.26 Gbits/sec
+[  1] 52.0000-53.0000 sec   154 MBytes  1.29 Gbits/sec
+[  1] 53.0000-54.0000 sec   153 MBytes  1.29 Gbits/sec
+[  1] 54.0000-55.0000 sec   154 MBytes  1.29 Gbits/sec
+[  1] 55.0000-56.0000 sec   153 MBytes  1.28 Gbits/sec
+[  1] 56.0000-57.0000 sec   147 MBytes  1.23 Gbits/sec
+[  1] 57.0000-58.0000 sec   146 MBytes  1.22 Gbits/sec
+[  1] 58.0000-59.0000 sec   147 MBytes  1.23 Gbits/sec
+[  1] 59.0000-60.0000 sec   148 MBytes  1.24 Gbits/sec
+[  1] 0.0000-60.0000 sec  8.91 GBytes  1.28 Gbits/sec
+[  1] Sent 9564032 datagrams
+[  1] Server Report:
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  1] 0.0000-60.0000 sec  8.91 GBytes  1.27 Gbits/sec   0.000 ms 2235/9564031 (0%)
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:08:47][0m [01;34m~/lab5[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mperf -c 10.0.0.1 -u -t 3[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:08:47][0m [01;34m~/lab5[0m$ sudo ip netns exec pc2 iperf -c 10.0.0.1 -u -t 3
+[?2004l------------------------------------------------------------
+Client connecting to 10.0.0.1, UDP port 5001
+Sending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)
+UDP buffer size:  208 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.2 port 45258 connected with 10.0.0.1 port 5001
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-3.0172 sec   386 KBytes  1.05 Mbits/sec
+[  1] Sent 270 datagrams
+[  1] Read UDP fin failed: Connection refused
+[  1] Read UDP fin failed: Connection refused
+[  3] WARNING: did not receive ack of last datagram after 10 tries.
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:09:33][0m [01;34m~/lab5[0m$ [7msudo ip netns del pc2[27msudo ip netns del pc2
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:10:15][0m [01;34m~/lab5[0m$ [7msudo chown -R oksana:ok[27m[7ms[27m[7mana ~/lab5[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:10:15][0m [01;34m~/lab5[0m$ sudo chown -R oksana:oksana ~/lab5
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:10:22][0m [01;34m~/lab5[0m$ [7mhistory > ~/lab5/histor[27m[7my[27m[7m_lab5.txt[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:10:22][0m [01;34m~/lab5[0m$ history > ~/lab5/history_lab5.txt
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:10:26][0m [01;34m~/lab5[0m$ [7mdate[27mdate
+[?2004lTue Dec  1 21:10:30 EET 2026
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 21:10:30][0m [01;34m~/lab5[0m$ [7mexit[27mexit
+[?2004lexit
+
+Script done on 2026-12-01 19:10:45+00:00 [COMMAND_EXIT_CODE="0"]
